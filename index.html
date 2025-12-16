@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trello Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>📋 Trello Clone</h1>
+    <div class="loading-indicator" id="loading">Loading...</div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Board -->
+    <div id="board"></div>
+
+    <!-- Add List Section -->
+    <div class="add-list-section">
+      <input 
+        id="list-input" 
+        placeholder="Enter list name..." 
+        maxlength="512"
+      />
+      <button id="add-list" class="btn-primary">
+        <span>+ Add List</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
